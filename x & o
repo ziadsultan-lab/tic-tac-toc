@@ -1,0 +1,29 @@
+/******************************************************************************
+obiettivo fare tic tac tok 
+   primo passo e una 3x3 o doppio array int o char
+[][][]
+[][][]
+[][][]
+con int scegli la posizione stampare ad esempio 1 e x 2 e y 
+quindi
+int[3][3] array ;
+utente inserisce la posizione 
+x (scanf), y (scanf)
+da 0 a 2 se maggiore ti da un errore .
+[1][2][]
+[1][1][1]
+[2][2][]
+_______
+stampa 
+[x][y][]
+[x][x][x]
+[y][y][]
+*******************************************************************************/
+#include <stdio.h>
+
+int main()
+{
+    printf("Hello World");
+
+    return 0;
+}
